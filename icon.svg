@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Terminal touch copy">
+  <rect x="5" y="7" width="20" height="16" rx="4" fill="#17191d"/>
+  <path d="M9.5 12.5 13 15l-3.5 2.5" fill="none" stroke="#f2f4f8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 17.5h5" fill="none" stroke="#f2f4f8" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="19" y="17" width="12" height="13" rx="3" fill="#247bbf"/>
+  <path d="M22.5 21.5h5M22.5 25h5" fill="none" stroke="#f2f4f8" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

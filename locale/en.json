@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Terminal touch enhancements",
+    "description": "Touches enhancements for the DSH Web terminal: long-press for about half a second to open a selectable sheet with the currently visible terminal text (long-press to select or tap Copy all; soft-wrapped lines keep their on-screen breaks), with a dismissible first-run hint; pan up and down on the terminal to scroll its content with inertia instead of triggering browser pull-to-refresh; when the soft keyboard opens, the page follows the visual viewport so the terminal bottom is no longer covered. Desktop mouse use is unaffected."
+  }
+}
