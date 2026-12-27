@@ -1,5 +1,7 @@
 # dsh-terminal-enhanced
 
+English | [中文](README.zh.md)
+
 Touch-device enhancements for the DSH Web terminal:
 
 - **Long-press copy**: long-press a Web terminal for about half a second to open a sheet with the currently visible terminal screen text. Long-press inside the sheet to select text with the OS handles, or tap **Copy all** to copy the visible screen at once (soft-wrapped lines keep their on-screen breaks). Tap **Close**, press Escape, or tap the dimmed backdrop to return to the terminal. A dismissible hint appears once near the bottom of the page on touch devices.
